@@ -23,3 +23,11 @@ wled_presets_peacetree3.json
 * peacetree24: colortwinkles aqua flash
 * peacetree25: glitter rainbow
 * peacetree26: noise4 color gradient white and blue
+
+wled_presets_peacetree4.json (contributed by Julie Garrett)
+* peacetree21: dim, slower meteor, rainbow bands
+* peacetree22: brighter, faster, meteor, rainbow bands
+* peacetree23: faster, meteor, rainbow
+* peacetree24: glitter, rainbow bands
+* peacetree25: faster, glitter, rainbow
+* peacetree26: noise4 color gradient white and blue
